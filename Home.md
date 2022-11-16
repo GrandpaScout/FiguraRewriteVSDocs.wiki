@@ -1,6 +1,6 @@
 # How to use
 
-<img src="https://user-images.githubusercontent.com/35317603/202072172-08de663d-ddd9-4fd6-a2d8-18d04814a93e.png" align="right"></img>
+<img src="https://user-images.githubusercontent.com/35317603/202074046-610559ea-2847-43db-b5cc-4aa57fa168e2.png" align="right"></img>
 
 First, determine which version of the docs you need.
 
@@ -11,7 +11,7 @@ Do not select "upcoming" unless you know what you are doing.
 
 <hr width="100%">
 
-<img src="https://user-images.githubusercontent.com/35317603/202074046-610559ea-2847-43db-b5cc-4aa57fa168e2.png" align="right"></img>
+<img src="https://user-images.githubusercontent.com/35317603/202072172-08de663d-ddd9-4fd6-a2d8-18d04814a93e.png" align="right"></img>
 
 Click the `<> Code` button and click "Download ZIP"
 
