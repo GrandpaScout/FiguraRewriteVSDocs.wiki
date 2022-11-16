@@ -25,7 +25,7 @@ You can now open the `.code-workspace` file to open VSCode in the Figura avatars
 
 <hr width="100%">
 
-<img src="https://user-images.githubusercontent.com/35317603/202081275-052c756f-2c0b-4f4d-b576-dcb44db2754a.png" align="right"></img>
+<img src="https://user-images.githubusercontent.com/35317603/202081915-83feedf2-1ef5-49f3-a8c5-63c99236f2c3.png" align="right"></img>
 
 ## Checking the Selected Version
 
