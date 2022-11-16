@@ -29,4 +29,4 @@ You can now open the `.code-workspace` file to open VSCode in the Figura avatars
 
 ## Checking the Selected Version
 
-If you are not sure which version you have selected, view the description of the repository. It will usually contain the current version that this branch represents.
+If you are not sure which version you have selected, view the README below the file list. It will contain the Figura version that the currently selected branch represents.
