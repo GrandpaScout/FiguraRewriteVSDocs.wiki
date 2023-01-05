@@ -21,7 +21,7 @@ Click the `<> Code` button and click "Download ZIP"
 
 Once the zip is downloaded, open it and go to the `src/` folder and drag the contents of that folder to your Figura `avatars` folder.
 
-You can now open the `.code-workspace` file to open VSCode in the Figura avatars folder ready to use.
+You can now open the `.code-workspace` file to open VSCode in the Figura avatars folder and begin coding.
 
 <hr width="100%">
 
