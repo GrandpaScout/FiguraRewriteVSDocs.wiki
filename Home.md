@@ -9,7 +9,7 @@ First, determine which version of the docs you need.
 
 If the version you need is the latest available version of Figura, skip to the next step.
 
-If the version you need is not the latest available version of Figura, click `├┘ Latest` and select the version you need.  
+If the version you need is not the latest available version of Figura, click `├┘ Latest ▾` and select the version you need.  
 Do not select "upcoming" unless you know what you are doing.
 
 <hr width="100%">
@@ -18,7 +18,7 @@ Do not select "upcoming" unless you know what you are doing.
 
 ## Downloading the Docs
 
-Click the `<> Code` button and click "Download ZIP"
+Click the `<> Code ▾` button and click "Download ZIP"
 
 Once the zip is downloaded, open it and go to the `src/` folder and drag the contents of that folder to your Figura `avatars` folder.
 
