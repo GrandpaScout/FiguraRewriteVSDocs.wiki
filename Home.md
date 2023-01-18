@@ -1,4 +1,4 @@
-##### Did you get to this wiki from a direct link? First read the instructions below and then click `<> Code` to reach the docs files.
+##### Did you get to this wiki from a direct link? First read the instructions below and then click `<> Code` in the top-left to reach the docs files.
 # How to use
 
 <img src="https://user-images.githubusercontent.com/35317603/202074046-610559ea-2847-43db-b5cc-4aa57fa168e2.png" align="right"></img>
