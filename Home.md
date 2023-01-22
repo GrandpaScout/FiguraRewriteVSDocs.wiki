@@ -104,7 +104,7 @@ Make sure you have [Sumneko's Lua Server](https://marketplace.visualstudio.com
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/luaserver-test.png"
   width="250" height="46" align="right">
 </img>
-You can quickly test if it is installed properly by typing `local variable` and hovering over *`variable`*. You should get something similar to the image on the right.
+You can quickly test if it is installed properly by typing `local variable` into a lua file and hovering over *`variable`*. You should get something similar to the image on the right.
 <img
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/seperator.png"
   width="100%" height="1">
@@ -113,7 +113,7 @@ You can quickly test if it is installed properly by typing `local variable` and
 ## Reload Visual Studio Code
 If you installed the docs while VSCode was running, you might need to reload it so the docs can be found.
 
-To reload VSCode, press <kbd><kbd>Ctrl</kbd>**＋**<kbd>Shift</kbd>**＋**<kbd>P</kbd></kbd> or <kbd>F1</kbd>, type `>reload window` and press <kbd>Enter</kbd>.
+To reload VSCode, press <kbd><kbd>Ctrl</kbd>**+**<kbd>Shift</kbd>**+**<kbd>P</kbd></kbd> or <kbd>F1</kbd>, type `>reload window`, and press <kbd>Enter</kbd>.
 <img
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/seperator.png"
   width="100%" height="1">
@@ -141,7 +141,7 @@ If you installed manually, the file will likely be called `avatar.code‑workspa
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/doc-test.png"
   width="325" height="270" align="right">
 </img>
-To check if the docs are working, type `player` into a file and hover over it with your cursor. Something similar to the image on the right should appear.
+To check if the docs are working, type `player` into a lua file and hover over it with your cursor. Something similar to the image on the right should appear.
 
 Once you have confirmed the docs are working, just start typing. As you type, the Language Server will start suggesting classes, functions, methods, and so on.
 
