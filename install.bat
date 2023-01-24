@@ -232,6 +232,10 @@ if (( $was_set != 0 )); then
   shopt -u dotglob
 fi
 
+if [[ ! -e ./.luarc.json ]]; then
+  mv "./$TEMP/src/.luarc.json" "./.luarc.json" &>/dev/null
+fi
+
 rm -rf --preserve-root "./$TEMP" &>/dev/null
 
 echo ""
@@ -468,6 +472,10 @@ IF EXIST ".\.vscode" (
 
 IF NOT EXIST "*.code-workspace" (
   MOVE ".\%TEMP%\src\avatar.code-workspace" ".\%FolderName%.code-workspace" >nul 2>&1
+)
+
+IF NOT EXIST ".luarc.json" (
+  MOVE ".\%TEMP%\src\.luarc.json" ".\.luarc.json" >nul 2>&1
 )
 
 RMDIR /Q /S ".\%TEMP%" >nul 2>&1
