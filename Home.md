@@ -76,11 +76,10 @@ If you are not sure which version you have selected, view the README below the f
 
 Click the `<> Code ▾` button and click "Download ZIP"
 
-Once the zip is downloaded, open it and go to the `src` folder.  
+Once the zip is downloaded, open it and go to the `src` folder.
+
 If you are installing the docs for all of your avatars, drag the contents of that folder to your <samp>*figura/avatars*</samp> folder.  
 If you are installing the docs for use in a single avatar, drag the contents of that folder to same folder that contains the <samp>*avatar.json*</samp> file.
-
-and drag the contents of that folder to your <samp>*figura/avatars*</samp> folder.
 <img
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/seperator.png"
   width="100%" height="1">
