@@ -19,11 +19,16 @@ If you want something to install the docs for you, right click the image below a
 )
 
 Once you download the file, put it in the folder you wish to install the docs in.  
-If you are installing the docs for all of your avatars, put it in your <samp>*figura/avatars*</samp> folder.  
-If you are installing the docs for use in a single avatar, put it in the same spot as the <samp>*avatar.json*</samp> file.
+Put it in the same spot as your avatar's <samp>*avatar.json*</samp> file.
+
+> [!WARNING]  
+> Dragging the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.  
+> It will still work, but no guarantees are made due to upcoming Figura changes.
+>
+> If you wish to undo this, open the `.luarc.json` file the installer creates and uncomment lines 7-12.
 
 If you are on Windows, just double‑click the file to start it.  
-If you are on Linux, run the file with `./install.bat`.
+If you are on Linux, run the file with `bash ./install.bat`.
 
 </dd></dl>
 </details>
@@ -76,10 +81,15 @@ If you are not sure which version you have selected, view the README below the f
 
 Click the `<> Code ▾` button and click "Download ZIP"
 
-Once the zip is downloaded, open it and go to the `src` folder.
+Once the zip is downloaded, open it and go to the `src` folder.  
+Drag the contents of that folder to folder that contains your avatar's <samp>*avatar.json*</samp> file.
 
-If you are installing the docs for all of your avatars, drag the contents of that folder to your <samp>*figura/avatars*</samp> folder.  
-If you are installing the docs for use in a single avatar, drag the contents of that folder to same folder that contains the <samp>*avatar.json*</samp> file.
+> [!WARNING]  
+> Dragging the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.
+> It will still work, but no guarantees are made due to upcoming Figura changes.
+>
+> If you wish to undo this, open the `.luarc.json` file and uncomment lines 7-12.
+
 <img
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/seperator.png"
   width="100%" height="1">
