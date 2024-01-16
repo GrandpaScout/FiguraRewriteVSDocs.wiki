@@ -22,10 +22,8 @@ Once you download the file, put it in the folder you wish to install the docs in
 Put it in the same spot as your avatar's <samp>*avatar.json*</samp> file.
 
 > **⚠&ensp; WARNING**  
-> Dragging the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.  
+> Installing the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.  
 > It will still work, but no guarantees are made due to upcoming Figura changes.
->
-> If you wish to undo this, open the `.luarc.json` file the installer creates and uncomment lines 7-12.
 
 If you are on Windows, just double‑click the file to start it.  
 If you are on Linux, run the file with `bash ./install.bat`.
@@ -87,8 +85,6 @@ Drag the contents of that folder to folder that contains your avatar's <samp>*av
 > **⚠&ensp; WARNING**  
 > Dragging the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.
 > It will still work, but no guarantees are made due to upcoming Figura changes.
->
-> If you wish to undo this, open the `.luarc.json` file and uncomment lines 7-12.
 
 <img
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/seperator.png"
