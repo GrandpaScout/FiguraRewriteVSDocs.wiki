@@ -21,10 +21,6 @@ If you want something to install the docs for you, right click the image below a
 Once you download the file, put it in the folder you wish to install the docs in.  
 Put it in the same spot as your avatar's <samp>*avatar.json*</samp> file.
 
-> **⚠&ensp; WARNING**  
-> Installing the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.  
-> It will still work, but no guarantees are made due to upcoming Figura changes.
-
 If you are on Windows, just double‑click the file to start it.  
 If you are on Linux, run the file with `bash ./install.bat`.
 
@@ -81,10 +77,6 @@ Click the `<> Code ▾` button and click "Download ZIP"
 
 Once the zip is downloaded, open it and go to the `src` folder.  
 Drag the contents of that folder to folder that contains your avatar's <samp>*avatar.json*</samp> file.
-
-> **⚠&ensp; WARNING**  
-> Dragging the docs into the <samp>*figura/avatars*</samp> folder is no longer supported as of `0.1.2` `V8`.
-> It will still work, but no guarantees are made due to upcoming Figura changes.
 
 <img
   src="https://raw.githubusercontent.com/wiki/GrandpaScout/FiguraRewriteVSDocs/seperator.png"
