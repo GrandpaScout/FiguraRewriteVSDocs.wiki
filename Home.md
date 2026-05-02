@@ -19,7 +19,7 @@ If you want something to install the docs for you, right click the image below a
 )
 
 Once you download the file, put it in the folder you wish to install the docs in.  
-Put it in the same spot as your avatar's <samp>*avatar.json*</samp> file.
+Either put it in the same spot as your avatar's <samp>*avatar.json*</samp> file or in the <samp>*avatars*</samp> folder.
 
 If you are on Windows, just double‑click the file to start it.  
 If you are on Linux, run the file with `bash ./install.bat`.
